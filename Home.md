@@ -6,4 +6,5 @@ This Wiki is an archive of the Planme project documentation.
 - [[Project Prosposal|Project Proposal]]
 - [[Vision Statement]]
 - [[Development Plan]]
+- [[Use Case]]
 
