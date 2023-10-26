@@ -11,10 +11,6 @@ We've done some work ahead of the plan:
 - Natural Language Models were trained before the start of the sprint.
 - The documentation.
 
-and some problems we've figured out along the plan:
-- The slow Google Classroom API.
-- Google's credential Login.
-
 ### Poorly performed or need to improve
 We've found that we have several design-related problems:
 - There are some design flaws that lead to inefficient structures.
