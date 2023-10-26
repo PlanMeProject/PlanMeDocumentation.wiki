@@ -2,9 +2,10 @@
 PlanMe is a web application to help students who use Google Classroom plan and track their assignments more easily.
 This Wiki is an archive of the Planme project documentation.
 
-## Planme Documents
+## Planme Documentations
 - [[Project Prosposal|Project Proposal]]
 - [[Vision Statement]]
 - [[Development Plan]]
 - [[Use Case]]
+- [[Sprint Retrospective]]
 - [Project Board](https://github.com/orgs/PlanMeProject/projects/1/views/1)
