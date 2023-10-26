@@ -21,3 +21,29 @@ Here are some points we can improve in the next week.
 - We have to review our design before the implementation.
 - Implement the **use cases** to mock the **real** functionalities and usage of each component.
 <!-- ________________________________________________________________________________________ -->
+
+## Week 2 (week 2/2 - Sprint #1)
+After our discussion on the work in week 2/2 of the 1st sprint, we've come up with follows points:
+
+### Well implemented.
+- The slow Google Classroom API.
+- Google's credential Login.
+- Authentication(Firebase)
+
+### Poorly performed or need to improve
+- We've figured out that it's better later on the deployment to separate each ends into different repository. (Shoutout to Sahanon for the suggestion)
+
+### Potential Improvement
+- We create the GitHub Organization and separate each ends from each other.
+<!-- ________________________________________________________________________________________ -->
+
+## Week 3 (week 1/2 - Sprint #2)
+After our discussion on the work in week 1/2 of the 2nd sprint, we've come up with follows points:
+### Well implemented.
+- The middle-man between both ends API implementation(Rest) work well.
+### Poorly performed or need to improve
+- The to-do view is behind the schedule. There're Drag and Drop implementation problem.
+### Potential Improvement
+- We'll need to spend more time understanding the beautiful drag and drop.
+- The sprint is to dense. We have consider more on the limited time we had and the workload from other subjects.
+- <!-- ________________________________________________________________________________________ -->
