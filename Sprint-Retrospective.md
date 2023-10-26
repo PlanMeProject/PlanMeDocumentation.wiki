@@ -23,7 +23,7 @@ Here are some points we can improve in the next week.
 <!-- ________________________________________________________________________________________ -->
 
 ## Week 2 (week 2/2 - Sprint #1)
-After our discussion on the work in week 2/2 of the 1st sprint, we've come up with follows points:
+After our discussion on the work in week 2/2 of the 1st sprint, we've come up with the following points:
 
 ### Well implemented.
 - The slow Google Classroom API.
@@ -34,16 +34,16 @@ After our discussion on the work in week 2/2 of the 1st sprint, we've come up wi
 - We've figured out that it's better later on the deployment to separate each ends into different repository. (Shoutout to Sahanon for the suggestion)
 
 ### Potential Improvement
-- We create the GitHub Organization and separate each ends from each other.
+- We create the GitHub Organization and separate each end from the other.
 <!-- ________________________________________________________________________________________ -->
 
 ## Week 3 (week 1/2 - Sprint #2)
-After our discussion on the work in week 1/2 of the 2nd sprint, we've come up with follows points:
+After our discussion on the work in week 1/2 of the 2nd sprint, we've come up with the following points:
 ### Well implemented.
-- The middle-man between both ends API implementation(Rest) work well.
+- The middle-man between both ends, the API implementation(Rest) works well.
 ### Poorly performed or need to improve
-- The to-do view is behind the schedule. There're Drag and Drop implementation problem.
+- The to-do view is behind the schedule. There are drag-and-drop implementation problems.
 ### Potential Improvement
 - We'll need to spend more time understanding the beautiful drag and drop.
-- The sprint is to dense. We have consider more on the limited time we had and the workload from other subjects.
+- The sprint is too dense. We have considered more on the limited time we had and the workload from other subjects.
 <!-- ________________________________________________________________________________________ -->
