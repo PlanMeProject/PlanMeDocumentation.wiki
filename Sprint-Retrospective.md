@@ -46,4 +46,4 @@ After our discussion on the work in week 1/2 of the 2nd sprint, we've come up wi
 ### Potential Improvement
 - We'll need to spend more time understanding the beautiful drag and drop.
 - The sprint is to dense. We have consider more on the limited time we had and the workload from other subjects.
-- <!-- ________________________________________________________________________________________ -->
+<!-- ________________________________________________________________________________________ -->
