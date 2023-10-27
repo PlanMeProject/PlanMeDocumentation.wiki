@@ -7,6 +7,6 @@ This Wiki is an archive of the Planme project documentation.
 - [[Vision Statement]]
 - [[Development Plan]]
 - [[Use Case]]
-- [[User Story]]
+- [[User Stories]]
 - [[Sprint Retrospective]]
 - [Project Board](https://github.com/orgs/PlanMeProject/projects/1/views/1)
