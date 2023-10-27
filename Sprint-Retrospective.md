@@ -40,7 +40,7 @@ After our discussion on the work in week 2/2 of the 1st sprint, we've come up wi
 ## Week 3 (week 1/2 - Sprint #2)
 After our discussion on the work in week 1/2 of the 2nd sprint, we've come up with the following points:
 ### Well implemented.
-- The middle-man between both ends, the API implementation(Rest) works well.
+-  Rest framework implementation.
 ### Poorly performed or need to improve
 - The to-do view is behind the schedule. There are drag-and-drop implementation problems.
 ### Potential Improvement
