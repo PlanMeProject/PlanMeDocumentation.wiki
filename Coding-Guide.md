@@ -10,7 +10,7 @@ Our team agreed to use `Tab` for the indentions.
 
 ### Line length >= 79 rule is not fully restricted
 Lines are preferred to be >= 79 characters.
-The restriction can be ignored if it increases the readability.
+The restriction can be ignored in some cases if it increases the readability.
 
 ## Naming Convention
 We will follow the PEP8 naming convention:
