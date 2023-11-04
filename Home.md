@@ -3,10 +3,13 @@ PlanMe is a web application to help students who use Google Classroom plan and t
 This Wiki is an archive of the Planme project documentation.
 
 ## Planme Documentations
+### Pre-development documents
 - [[Project Prosposal|Project Proposal]]
 - [[Vision Statement]]
 - [[Development Plan]]
 - [[Use Case]]
 - [[User Stories]]
+
+### Progression documents
 - [[Sprint Retrospective]]
 - [Project Board](https://github.com/orgs/PlanMeProject/projects/1/views/1)
