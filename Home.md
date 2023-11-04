@@ -9,6 +9,7 @@ This Wiki is an archive of the Planme project documentation.
 - [[Development Plan]]
 - [[Use Case]]
 - [[User Stories]]
+- [[Coding Guide]]
 
 ### Progression documents
 - [[Sprint Retrospective]]
