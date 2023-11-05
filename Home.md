@@ -14,3 +14,6 @@ This Wiki is an archive of the Planme project documentation.
 ### Progression documents
 - [[Sprint Retrospective]]
 - [Project Board](https://github.com/orgs/PlanMeProject/projects/1/views/1)
+
+### API Endpoints
+- [PlanMe API Endpoints(Postman)](https://documenter.getpostman.com/view/21095095/2s9YXfa2zZ)
