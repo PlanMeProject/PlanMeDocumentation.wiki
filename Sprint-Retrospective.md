@@ -61,6 +61,6 @@ After our discussion on the work in week 2/2 of the 2nd sprint, we've come up wi
 - The workload doesn't equally balance between the frontend and the backend team.
 ### Potential Improvement
 - We run the GitHub Action on our own computer.
-- Make both ends pass the token between each other in authentication.
+- Make frontend pass the token to the backend in the authentication.
 - Unoccupied backend developers will be transferred to help the frontend.
 <!-- ________________________________________________________________________________________ -->
