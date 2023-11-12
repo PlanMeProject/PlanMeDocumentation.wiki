@@ -3,3 +3,9 @@
 
 ## Naming Conventions for Branches
 > Most of our conventions are referenced from [Medium Blog: Naming conventions for Git Branches — a Cheatsheet by Abhay Amin](https://medium.com/@abhay.pixolo/naming-conventions-for-git-branches-a-cheatsheet-8549feca2534)
+
+| Branch Type         | Prefix             | Example Branch Name               |
+|----------------------|--------------------|-----------------------------------|
+| Feature Branches    | `feature/`         | `feature/taskboard`            |
+| Bugfix Branches     | `bugfix/`          | `bugfix/stupid-bug`           |
+| Hotfix Branches     | `hotfix/`          | `hotfix/critical-bug`  |
