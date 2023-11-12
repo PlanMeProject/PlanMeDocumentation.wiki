@@ -9,5 +9,7 @@
 | Feature Branches    | `feature/`         | `feature/taskboard`            |
 | Bugfix Branches     | `bugfix/`          | `bugfix/stupid-bug-fix`           |
 | Hotfix Branches     | `hotfix/`          | `hotfix/critical-bug`  |
+| Release Branches    | `release/`         | `release/v1.0.0`                  |
+| Documentation Branches | `docs/`          | `docs/installation`              |
 
 > We won't implement the 'Ticket Numbers' system as our team isn't big enough for the Ticket Numbers to have a significant improvement.
