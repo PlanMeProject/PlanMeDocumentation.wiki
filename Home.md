@@ -10,6 +10,7 @@ This Wiki is an archive of the Planme project documentation.
 - [[Use Case]]
 - [[User Stories]]
 - [[Coding Guide]]
+- [[Branch Convention]]
 
 ### Progression documents
 - [[Sprint Retrospective]]
