@@ -11,6 +11,7 @@ This Wiki is an archive of the Planme project documentation.
 - [[User Stories]]
 - [[Coding Guide]]
 - [[Branch Convention]]
+- [[Class Diagram]]
 
 ### Progression documents
 - [[Sprint Retrospective]]
