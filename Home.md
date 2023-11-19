@@ -14,6 +14,7 @@ This Wiki is an archive of the Planme project documentation.
 ### Structural documents
 - [[Coding Guide]]
 - [[Branch Convention]]
+- [[Domain Model]]
 - [[Class Diagram]]
 
 ### Progression documents
