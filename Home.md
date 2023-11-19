@@ -16,7 +16,7 @@ This Wiki is an archive of the Planme project documentation.
 - [[Branch Convention]]
 - [[Domain Model]]
 - [[Class Diagram]]
--[[Sequence Diagram]]
+- [[Sequence Diagram]]
 
 ### Progression documents
 - [[Sprint Retrospective]]
