@@ -5,7 +5,7 @@ This Wiki is an archive of the Planme project documentation.
 ## Planme Documentations
 ### Proposal and Related Documents
 - [[Project Prosposal|Project Proposal]]
-- [Proposal Presentatiom](https://www.canva.com/design/DAFxJ8USSv0/48jmbRCpYfJR7i9o3t0dKg/edit?utm_content=DAFxJ8USSv0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- [Proposal Presentation](https://www.canva.com/design/DAFxJ8USSv0/48jmbRCpYfJR7i9o3t0dKg/edit?utm_content=DAFxJ8USSv0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 - [[Vision Statement]]
 - [[Development Plan]]
 - [[Use Case]]
