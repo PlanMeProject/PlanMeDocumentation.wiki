@@ -5,8 +5,9 @@ as it's a well-known convention among our team members.
 ## Code Formatting
 Here are the decisions on the code format for our project:
 
-### Tab! not spaces
-Our team agreed to use `Tab` for the indentions. 
+### 4-Spaces Indentation
+Our team agreed to use `4-spaces` for the intentions. 
+> Editor Note: We've used `TAB` indentation before, but our IDE changed all our indentations to spaces even though we pressed `TAB`. Our team decided to change the indentation to space as most of our codes to this state were committed using this style.
 
 ### Line length >= 79 rule is not fully restricted
 Lines are preferred to be >= 79 characters.
