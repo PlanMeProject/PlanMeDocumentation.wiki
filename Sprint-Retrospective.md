@@ -2,6 +2,7 @@
 > Note: Although we have a two-week sprint, the retrospectives were held weekly as our professor suggested.
 <!-- ________________________________________________________________________________________ -->
 
+# Sprint 1
 ## Week 1 (week 1/2 - Sprint #1)
 After our discussion on the work in week 1/2 of the 1st sprint, we've come up with the following points:
 ### Well implemented
@@ -36,7 +37,7 @@ After our discussion on the work in week 2/2 of the 1st sprint, we've come up wi
 ### Potential Improvement
 - We create the GitHub Organization and separate each end from the other.
 <!-- ________________________________________________________________________________________ -->
-
+# Sprint 2
 ## Week 3 (week 1/2 - Sprint #2)
 After our discussion on the work in week 1/2 of the 2nd sprint, we've come up with the following points:
 ### Well implemented.
@@ -63,4 +64,19 @@ After our discussion on the work in week 2/2 of the 2nd sprint, we've come up wi
 - We run the GitHub Action on our own computer.
 - Make frontend pass the token to the backend in the authentication.
 - Unoccupied backend developers will be transferred to help the frontend.
+<!-- ________________________________________________________________________________________ -->
+# Sprint 3
+## Week 5 (week 1/2 - Sprint #3)
+After our discussion on the work in week 1/2 of the 3rd sprint, we've come up with the following points:
+### Well implemented.
+- The main features are implemented.
+- All work done according to plans except for deployment.
+- Most of our documents were polished.
+### Poorly performed or need to improve
+- We have a docker problem that we still can't identify. (build was failed)
+- Unexpected deployment problem. The project's size is too big, and Heroku cannot handle it.
+### Potential Improvement
+- We temporarily reassign the docker work to the members who don't meet the docker problem. Those who failed to build a docker container
+were reassigned to do the leftover documents and presentation.
+- Currently seek an alternative by building the docker image which can be deployed on Heroku. (Currently working)
 <!-- ________________________________________________________________________________________ -->
