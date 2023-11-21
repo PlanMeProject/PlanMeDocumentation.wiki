@@ -1,1 +1,1 @@
->[Jump to the top](https://github.com/PlanMeProject/PlanMeDocumentation/wiki#welcome-to-the-planme-wiki)
+[To Homepage](https://github.com/PlanMeProject/PlanMeDocumentation/wiki#welcome-to-the-planme-wiki)
