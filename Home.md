@@ -4,23 +4,23 @@ This Wiki is an archive of the Planme project documentation.
 
 ## Planme Documentations
 ### Proposal and Related Documents
-- [[Project Prosposal|Project Proposal]]
+- [[Project Proposal|Project Proposal]]
 - [Proposal Presentation](https://www.canva.com/design/DAFxJ8USSv0/48jmbRCpYfJR7i9o3t0dKg/edit?utm_content=DAFxJ8USSv0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
-- [[Vision Statement]]
 - [[Development Plan]]
 - [[Use Case]]
 - [[User Stories]]
+- [[Vision Statement]]
 
 ### Structural documents
-- [[Coding Guide]]
 - [[Branch Convention]]
-- [[Domain Model]]
 - [[Class Diagram]]
+- [[Coding Guide]]
+- [[Domain Model]]
 - [[Sequence Diagram]]
 
 ### Progression documents
-- [[Sprint Retrospective]]
 - [Project Board](https://github.com/orgs/PlanMeProject/projects/1/views/1)
+- [[Sprint Retrospective]]
 
 ### API Endpoints
 - [PlanMe API Endpoints(Postman)](https://documenter.getpostman.com/view/21095095/2s9YXfa2zZ)
