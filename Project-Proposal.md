@@ -9,9 +9,10 @@ Google Classroom is a great tool for teachers and students to manage their cours
 
 These problems made us think about creating an easier way for students to track their assignments in Google Classroom. Planme will implement the concept of a “Task Board” to help the students plan and organize their assignments better.
 
-![Mockup_001](https://github.com/Jwizzed/planme/assets/33195267/4e3eb062-e73c-4c4c-8669-fb7db4752366)
 
-> ^ The Mockup image of the “Todo Board” page for PlanMe
+![Mockup_001](https://github.com/PlanMeProject/PlanMeDocumentation/assets/33195267/7b2bf081-a8b8-43e8-b586-f39891293d10)
+
+> ^ The Mockups image of the “Todo Board” page for PlanMe
 
 ## Inspired and Similar Products
 
