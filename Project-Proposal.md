@@ -2,7 +2,7 @@
 This is the GitHub Wiki Version of the [ISP Project Proposal: PlanMe](https://docs.google.com/document/d/1fFm_LT_nZxrnQ1NdVJuQ402GhvP2O8h8FVFcYGbfUHM/edit?usp=sharing) on Google Docs (**Required a KU account to access the Docs version**).
 
 ## Description
-PlanMe is a web application to help students who use Google Classroom to plan and keep track of their assignments more easily. The application will provide a “Task Board” that integrates the concept of the “Kanban Board” to help students observe their progress more easily and be able to plan the workload more efficiently. Instead of using a paper-based or separate application to track all the tasks manually, PlanMe will automatically provide an assigned task on Google Classroom to the app.
+PlanMe is a web application to help students who use Google Classroom to plan and keep track of their assignments more easily. The application will provide a “Task Board” that integrates the concept of the “Todo Board” to help students observe their progress more easily and be able to plan the workload more efficiently. Instead of using a paper-based or separate application to track all the tasks manually, PlanMe will automatically provide an assigned task on Google Classroom to the app.
 
 ## Background
 Google Classroom is a great tool for teachers and students to manage their course assignments. It currently has 150 million users and it’s widely used by many campuses, obviously in KU. However, with limited tools provided for planning, students might need to rely on a separate app(e.g. Notion) to keep track of their work progress. 
