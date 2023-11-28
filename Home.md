@@ -10,6 +10,7 @@ This Wiki is an archive of the Planme project documentation.
 - [[Use Case]]
 - [[User Stories]]
 - [[Vision Statement]]
+- [Presentation Slide](https://www.canva.com/design/DAF1MK3D-i4/a039i37vk6OpkcpnQFn88g/edit?utm_content=DAF1MK3D-i4&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 ### Structural documents
 - [[Branch Convention]]
