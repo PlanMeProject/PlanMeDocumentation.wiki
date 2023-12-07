@@ -31,7 +31,7 @@ result = num1 + num2  # Calculate the summation of num1 and num2
 ## Docstring and Type Hint
 * All the public classes and functions must contain a descriptive docstring, describing the functionalities.
 * **Sphinx docstring format** will be implemented as the main format.
-* Python's type hint will be implemented instead of the Sphinx style type indicator(:type, :rtype).
+* Python's type hint will be implemented instead of the Sphinx style type indicator (:type, :rtype).
 
 ### Example
 ```py
