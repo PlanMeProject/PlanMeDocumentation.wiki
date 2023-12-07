@@ -1,6 +1,6 @@
 ## Process
 In this project, the team agreed on implementing the SCRUM Software Process with a sprint length of 2 weeks.
-We'll have a daily meeting at 09:00 PM on Discord and the Sprint Retrospective will be held onsite at the KU facility if possible(Discord in the case that we're working remotely).
+We'll have a daily meeting at 09:00 PM on Discord and the Sprint Retrospective will be held onsite at the KU facility if possible (Discord in the case that we're working remotely).
 
 ## Development Plan
 | Sprint dates                    | Major Work and Goal(s)                                                                                                                                                    | Milestones                                                                                                                                                     |
