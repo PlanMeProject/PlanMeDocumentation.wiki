@@ -10,13 +10,13 @@
 - **Create sub-task**: The user clicks into the task card on any view. The user will be able to list a checklist of sub-tasks.
 - **Modify sub-task**: The user clicks into the task card on any view. The user will be able to change the sub-task information.
 - **Delete sub-task**: The user clicks into the task card on any view. The user will be able to delete the sub-tasks.
-- **Create a task(Google Classroom)**: The data retrieved from Google Classroom appear as tasks in each view.
+- **Create a task (Google Classroom)**: The data retrieved from Google Classroom appear as tasks in each view.
 - **Trigger the summarization model**: The user triggers the summarization model. The model collects the description of the task and returns the summarization of the text.
 - **Trigger the task-to-step model**: The user triggers the task-to-step model. The model collects the description of the task and returns the list pf steps generated according to the description.
 
 ## Casual Use Case
 
-### Create task(User)
+### Create task (User)
 
 **Main success scenarios**:
     - The User be able to create the task
@@ -27,12 +27,12 @@
 
 ## Fully Dressed Use Case
 
-### Login(and data retrieve)
+### Login (and data retrieve)
 
 - **Primary Actor**: User
 - **Stakeholders**: 
-    - User(logging in)
-    - Google Classroom(Provide the credentials and data of the User)
+    - User (logging in)
+    - Google Classroom (Provide the credentials and data of the User)
 - **Precondition**: 
     - The User must not log in yet.
 - **Success Guarantee**:
@@ -53,7 +53,7 @@
     - Usability
         - The login page must be simple enough that the User understands what to do.
     - Reliability
-        - The login must available at all time(when there is no problem on Google API)
+        - The login must available at all time (when there is no problem on Google API)
     - Performance
         - The login and data collection must finish within 30 seconds.
     - Supportability
