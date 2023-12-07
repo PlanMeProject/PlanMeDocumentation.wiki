@@ -15,7 +15,7 @@ We've done some work ahead of the plan:
 ### Poorly performed or need to improve
 We've found that we have several design-related problems:
 - There are some design flaws that lead to inefficient structures.
-- Some fields in our database don't suit the real situation(e.g. unusable dashboard database).
+- Some fields in our database don't suit the real situation (e.g. unusable dashboard database).
 
 ### Potential Improvement
 Here are some points we can improve in the next week.
@@ -27,9 +27,9 @@ Here are some points we can improve in the next week.
 After our discussion on the work in week 2/2 of the 1st sprint, we've come up with the following points:
 
 ### Well implemented.
-- The slow Google Classroom API(Fixed).
+- The slow Google Classroom API (Fixed).
 - Google's credential Login.
-- Authentication(Firebase)
+- Authentication (Firebase)
 
 ### Poorly performed or need to improve
 - We've figured out that it's better later on the deployment to separate each ends into different repository. (Shoutout to Sahanon for the suggestion)
