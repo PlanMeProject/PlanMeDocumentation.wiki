@@ -24,4 +24,4 @@ This Wiki is an archive of the Planme project documentation.
 - [[Sprint Retrospective]]
 
 ### API Endpoints
-- [PlanMe API Endpoints(Postman)](https://documenter.getpostman.com/view/21095095/2s9YXfa2zZ)
+- [PlanMe API Endpoints (Postman)](https://documenter.getpostman.com/view/21095095/2s9YXfa2zZ)
